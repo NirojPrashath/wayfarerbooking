@@ -1,0 +1,67 @@
+/* ============================================================================
+   Wayfarer — the brand layer.
+
+   `airbnb` (the base design system) supplies travel-marketplace structure and
+   component behaviour. This file supplies the identity: a plum-and-sunflower
+   palette with a warm sand canvas, which reads editorial rather than corporate
+   and does not fight the photography.
+   ========================================================================== */
+
+:root {
+  /* --- primitives ------------------------------------------------------- */
+  --wf-ink: #241a33;        /* headings and body text */
+  --wf-plum: #4b2e83;       /* primary: buttons, links, active states */
+  --wf-plum-600: #3b2269;   /* hover / pressed */
+  --wf-violet-50: #f5f1fb;  /* tint fills, soft panels */
+
+  --wf-sun: #f7b500;        /* accent: ratings, highlights, "only 2 left" */
+  --wf-sun-50: #fef7e6;
+  --wf-sun-800: #7f5500;    /* text on sun tints — readable, not neon */
+
+  --wf-green: #127a52;      /* confirmed, available, free cancellation */
+  --wf-green-50: #e9f6f0;
+  --wf-red: #b3382a;        /* errors and destructive actions only */
+
+  --wf-sand: #faf7f2;       /* page canvas — warm, so photography sits in it */
+  --wf-white: #ffffff;
+  --wf-line: #eae4f0;
+  --wf-line-strong: #d8d0e2;
+  --wf-muted: #6c6579;      /* 5.0:1 on white */
+  --wf-text: #2f2740;
+
+  /* --- semantic: what the installed components read --------------------- */
+  --background: var(--wf-white);
+  --foreground: var(--wf-text);
+
+  --card: var(--wf-white);
+  --card-foreground: var(--wf-text);
+
+  --popover: var(--wf-white);
+  --popover-foreground: var(--wf-text);
+
+  --primary: var(--wf-plum);
+  --primary-foreground: #ffffff;
+
+  --secondary: var(--wf-violet-50);
+  --secondary-foreground: var(--wf-plum-600);
+
+  --muted: var(--wf-sand);
+  --muted-foreground: var(--wf-muted);
+
+  --accent: var(--wf-violet-50);
+  --accent-foreground: var(--wf-plum-600);
+
+  --destructive: var(--wf-red);
+  --destructive-foreground: #ffffff;
+
+  --border: var(--wf-line);
+  --input: var(--wf-line);
+  --ring: var(--wf-plum);
+
+  --radius: 0.875rem;
+
+  /* --- type ------------------------------------------------------------- */
+  --wf-font: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wf-font-display: "Outfit Variable", Outfit, ui-sans-serif, system-ui, sans-serif;
+  --wf-font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+}

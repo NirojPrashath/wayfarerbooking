@@ -1,0 +1,25 @@
+# Installed dependencies and generated web build
+node_modules/
+dist/
+
+# IDE and operating-system files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Generated Android build files
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/.cxx/
+android/local.properties
+
+# Logs
+npm-debug.log*
